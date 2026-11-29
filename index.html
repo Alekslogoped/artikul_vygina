@@ -7,6 +7,11 @@
 <meta name="theme-color" content="#11142e">
 <title>Ледяное заклятие Вьюжаны</title>
 <link rel="icon" href="data:,">
+<script>
+  if (window.self !== window.top || new URLSearchParams(location.search).get('embed') === '1') {
+    document.documentElement.classList.add('embedded');
+  }
+</script>
 <style>
 :root{color-scheme:dark;--ink:#15152f;--snow:#f8f5ff;--lavender:#d8ccff;--muted:#c2bbdf;--line:#ffffff26}
 *{box-sizing:border-box}
@@ -144,6 +149,13 @@ dialog::backdrop{background:#0b10299c;backdrop-filter:blur(4px)}
  .progress-label{gap:5px;font-size:.78rem}
  .count{font-size:.86rem}
  .gem{height:7px}
+}
+.embedded body{background:none}
+.embedded .shell{width:100%;max-width:none;margin:0;padding:0;background:none}
+.embedded .stage{min-height:100vh;min-height:100dvh;border:0;border-radius:0;box-shadow:none}
+.embedded .figure{--level:clamp(38px,min(15vw,27dvh),208px)}
+@media(max-width:550px){
+ .embedded .figure{--level:clamp(30px,min(21vw,15dvh),108px)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.snow{display:none}}
 </style>
